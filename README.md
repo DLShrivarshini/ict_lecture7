@@ -1,1 +1,1 @@
-This repository contains materials for ICT lecture 7.
+This repository contains material for lecture 7.
